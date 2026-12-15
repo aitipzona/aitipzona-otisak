@@ -1,0 +1,5 @@
+AITipZona · 2026-12-15
+sha256: a87541220e9e63f9279bce335b62c6f1b860e5b862add762c1633733d6c709d9
+parova / matches: 48
+datoteka / file: https://aitipzona.com/data/otisak/2026-12-15.txt
+provjera / verify: sha256 of the file above must equal the line 'sha256'
